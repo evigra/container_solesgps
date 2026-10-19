@@ -1,0 +1,27 @@
+[submodule "addons/gpsmap"]
+	path = addons/gpsmap
+	url = git@github.com:evigra/gpsmap.git
+[submodule "addons/gpsmap_company"]
+	path = addons/gpsmap_company
+	url = git@github.com:evigra/gpsmap_company.git
+[submodule "addons/gpsmap_engine"]
+	path = addons/gpsmap_engine
+	url = git@github.com:evigra/gpsmap_engine.git
+[submodule "addons/gpsmap_geofence"]
+	path = addons/gpsmap_geofence
+	url = git@github.com:evigra/gpsmap_geofence.git
+[submodule "addons/gpsmap_history"]
+	path = addons/gpsmap_history
+	url = git@github.com:evigra/gpsmap_history.git
+[submodule "addons/gpsmap_mirror"]
+	path = addons/gpsmap_mirror
+	url = git@github.com:evigra/gpsmap_mirror.git
+[submodule "addons/gpsmap_street"]
+	path = addons/gpsmap_street
+	url = git@github.com:evigra/gpsmap_street.git
+[submodule "addons/gpsmap_website"]
+	path = addons/gpsmap_website
+	url = git@github.com:evigra/gpsmap_website.git
+[submodule "addons/instance_solesgps"]
+	path = addons/instance_solesgps
+	url = git@github.com:evigra/instance_solesgps.git
